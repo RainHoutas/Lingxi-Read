@@ -1,0 +1,7 @@
+{
+  "name": "灵犀阅读 (Lingxi Read)",
+  "description": "基于手势识别的沉浸式图书探索应用，使用 Gemini 提供智能推荐。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
